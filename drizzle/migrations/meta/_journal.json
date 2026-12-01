@@ -78,6 +78,13 @@
       "when": 1793688556722,
       "tag": "0010_ai_chat_messages",
       "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796110686701,
+      "tag": "0011_create_ai_knowledge_center",
+      "breakpoints": true
     }
   ]
 }

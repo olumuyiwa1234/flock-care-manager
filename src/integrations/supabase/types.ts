@@ -259,6 +259,246 @@ export type Database = {
         }
         Relationships: []
       }
+      church_ai_training: {
+        Row: {
+          answer: string
+          church_id: string
+          created_at: string
+          created_by: string
+          department: string | null
+          id: string
+          question: string
+          search_document: unknown
+          updated_at: string
+        }
+        Insert: {
+          answer: string
+          church_id?: string
+          created_at?: string
+          created_by?: string
+          department?: string | null
+          id?: string
+          question: string
+          search_document?: unknown
+          updated_at?: string
+        }
+        Update: {
+          answer?: string
+          church_id?: string
+          created_at?: string
+          created_by?: string
+          department?: string | null
+          id?: string
+          question?: string
+          search_document?: unknown
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      church_documents: {
+        Row: {
+          church_id: string
+          created_at: string
+          created_by: string
+          department: string | null
+          description: string
+          document_category: string
+          document_title: string
+          enabled_for_ai: boolean
+          extracted_text: string
+          file_path: string
+          file_size_bytes: number
+          id: string
+          mime_type: string
+          search_document: unknown
+          updated_at: string
+          uploaded_by_name: string
+        }
+        Insert: {
+          church_id?: string
+          created_at?: string
+          created_by?: string
+          department?: string | null
+          description?: string
+          document_category: string
+          document_title: string
+          enabled_for_ai?: boolean
+          extracted_text?: string
+          file_path: string
+          file_size_bytes: number
+          id?: string
+          mime_type: string
+          search_document?: unknown
+          updated_at?: string
+          uploaded_by_name?: string
+        }
+        Update: {
+          church_id?: string
+          created_at?: string
+          created_by?: string
+          department?: string | null
+          description?: string
+          document_category?: string
+          document_title?: string
+          enabled_for_ai?: boolean
+          extracted_text?: string
+          file_path?: string
+          file_size_bytes?: number
+          id?: string
+          mime_type?: string
+          search_document?: unknown
+          updated_at?: string
+          uploaded_by_name?: string
+        }
+        Relationships: []
+      }
+      church_faqs: {
+        Row: {
+          answer: string
+          church_id: string
+          created_at: string
+          created_by: string
+          department: string | null
+          id: string
+          question: string
+          search_document: unknown
+          updated_at: string
+        }
+        Insert: {
+          answer: string
+          church_id?: string
+          created_at?: string
+          created_by?: string
+          department?: string | null
+          id?: string
+          question: string
+          search_document?: unknown
+          updated_at?: string
+        }
+        Update: {
+          answer?: string
+          church_id?: string
+          created_at?: string
+          created_by?: string
+          department?: string | null
+          id?: string
+          question?: string
+          search_document?: unknown
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      church_profiles: {
+        Row: {
+          assistant_pastors: string
+          branches: string
+          church_address: string
+          church_id: string
+          church_mission: string
+          church_name: string
+          church_vision: string
+          created_at: string
+          created_by: string
+          departments: string
+          email_address: string
+          id: string
+          lead_pastor: string
+          phone_number: string
+          service_times: string
+          updated_at: string
+          website: string
+        }
+        Insert: {
+          assistant_pastors?: string
+          branches?: string
+          church_address?: string
+          church_id?: string
+          church_mission?: string
+          church_name?: string
+          church_vision?: string
+          created_at?: string
+          created_by?: string
+          departments?: string
+          email_address?: string
+          id?: string
+          lead_pastor?: string
+          phone_number?: string
+          service_times?: string
+          updated_at?: string
+          website?: string
+        }
+        Update: {
+          assistant_pastors?: string
+          branches?: string
+          church_address?: string
+          church_id?: string
+          church_mission?: string
+          church_name?: string
+          church_vision?: string
+          created_at?: string
+          created_by?: string
+          departments?: string
+          email_address?: string
+          id?: string
+          lead_pastor?: string
+          phone_number?: string
+          service_times?: string
+          updated_at?: string
+          website?: string
+        }
+        Relationships: []
+      }
+      church_sermons: {
+        Row: {
+          action_steps: string
+          church_id: string
+          created_at: string
+          created_by: string
+          department: string | null
+          id: string
+          key_points: string
+          preacher: string
+          scripture_references: string
+          search_document: unknown
+          sermon_date: string
+          sermon_summary: string
+          sermon_title: string
+          updated_at: string
+        }
+        Insert: {
+          action_steps?: string
+          church_id?: string
+          created_at?: string
+          created_by?: string
+          department?: string | null
+          id?: string
+          key_points?: string
+          preacher: string
+          scripture_references?: string
+          search_document?: unknown
+          sermon_date: string
+          sermon_summary?: string
+          sermon_title: string
+          updated_at?: string
+        }
+        Update: {
+          action_steps?: string
+          church_id?: string
+          created_at?: string
+          created_by?: string
+          department?: string | null
+          id?: string
+          key_points?: string
+          preacher?: string
+          scripture_references?: string
+          search_document?: unknown
+          sermon_date?: string
+          sermon_summary?: string
+          sermon_title?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
       church_settings: {
         Row: {
           church_name: string
