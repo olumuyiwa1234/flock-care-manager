@@ -19,15 +19,16 @@ export type Database = {
           created_at: string
           id: string
           message_id: string
-          parts: Json
+          parts: NonNullable<Json>
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
           message_id: string
-          parts: Json
+          parts: NonNullable<Json>
           role: string
           user_id: string
         }
@@ -35,7 +36,7 @@ export type Database = {
           created_at?: string
           id?: string
           message_id?: string
-          parts?: Json
+          parts?: NonNullable<Json>
           role?: string
           user_id?: string
         }
@@ -48,6 +49,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           announcement_id: string
           created_at?: string
@@ -82,6 +84,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           author_name?: string
           body: string
@@ -117,6 +120,7 @@ export type Database = {
           service_type: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           check_in_time?: string
           created_at?: string
@@ -155,6 +159,7 @@ export type Database = {
           member_id: string
           occasion: string
         }
+        ComputedFields: never
         Insert: {
           celebrated_on: string
           created_at?: string
@@ -190,6 +195,7 @@ export type Database = {
           status: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error?: string | null
@@ -233,6 +239,7 @@ export type Database = {
           status: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           celebrants?: string[]
@@ -271,6 +278,7 @@ export type Database = {
           search_document: unknown
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer: string
           church_id?: string
@@ -279,7 +287,7 @@ export type Database = {
           department?: string | null
           id?: string
           question: string
-          search_document?: unknown
+          search_document?: never
           updated_at?: string
         }
         Update: {
@@ -290,7 +298,7 @@ export type Database = {
           department?: string | null
           id?: string
           question?: string
-          search_document?: unknown
+          search_document?: never
           updated_at?: string
         }
         Relationships: []
@@ -314,6 +322,7 @@ export type Database = {
           updated_at: string
           uploaded_by_name: string
         }
+        ComputedFields: never
         Insert: {
           church_id?: string
           created_at?: string
@@ -328,7 +337,7 @@ export type Database = {
           file_size_bytes: number
           id?: string
           mime_type: string
-          search_document?: unknown
+          search_document?: never
           updated_at?: string
           uploaded_by_name?: string
         }
@@ -346,7 +355,7 @@ export type Database = {
           file_size_bytes?: number
           id?: string
           mime_type?: string
-          search_document?: unknown
+          search_document?: never
           updated_at?: string
           uploaded_by_name?: string
         }
@@ -364,6 +373,7 @@ export type Database = {
           search_document: unknown
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer: string
           church_id?: string
@@ -372,7 +382,7 @@ export type Database = {
           department?: string | null
           id?: string
           question: string
-          search_document?: unknown
+          search_document?: never
           updated_at?: string
         }
         Update: {
@@ -383,7 +393,7 @@ export type Database = {
           department?: string | null
           id?: string
           question?: string
-          search_document?: unknown
+          search_document?: never
           updated_at?: string
         }
         Relationships: []
@@ -408,6 +418,7 @@ export type Database = {
           updated_at: string
           website: string
         }
+        ComputedFields: never
         Insert: {
           assistant_pastors?: string
           branches?: string
@@ -465,6 +476,7 @@ export type Database = {
           sermon_title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           action_steps?: string
           church_id?: string
@@ -475,7 +487,7 @@ export type Database = {
           key_points?: string
           preacher: string
           scripture_references?: string
-          search_document?: unknown
+          search_document?: never
           sermon_date: string
           sermon_summary?: string
           sermon_title: string
@@ -491,7 +503,7 @@ export type Database = {
           key_points?: string
           preacher?: string
           scripture_references?: string
-          search_document?: unknown
+          search_document?: never
           sermon_date?: string
           sermon_summary?: string
           sermon_title?: string
@@ -509,6 +521,7 @@ export type Database = {
           radius_meters: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           church_name?: string
           geofence_enabled?: boolean
@@ -543,6 +556,7 @@ export type Database = {
           status: string
           target_user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           decided_at?: string | null
@@ -592,6 +606,7 @@ export type Database = {
           notes: string | null
           situation: string | null
         }
+        ComputedFields: never
         Insert: {
           contact_method: string
           contacted_on?: string
@@ -637,6 +652,7 @@ export type Database = {
           sender_name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -696,6 +712,7 @@ export type Database = {
           status: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           age_bracket?: string | null
           anniversary_day?: number | null
@@ -783,6 +800,7 @@ export type Database = {
           notification_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           dismissed_at?: string
           id?: string
@@ -808,6 +826,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           author_name?: string
           created_at?: string
@@ -850,6 +869,7 @@ export type Database = {
           phone: string | null
           sub_role: string | null
         }
+        ComputedFields: never
         Insert: {
           approval_status?: string
           approved_at?: string | null
@@ -883,6 +903,7 @@ export type Database = {
           token: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -910,6 +931,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           author_name?: string
           content: string
@@ -938,6 +960,7 @@ export type Database = {
           user_id: string
           visibility: string
         }
+        ComputedFields: never
         Insert: {
           author_name: string
           content: string
@@ -964,6 +987,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -981,7 +1005,19 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      can_view_knowledge_department: {
+        Args: { _department: string; _user_id: string }
+        Returns: boolean
+      }
+      search_ai_knowledge: {
+        Args: { p_limit?: number; p_query: string }
+        Returns: {
+          content: string
+          department: string
+          source_type: string
+          title: string
+        }[]
+      }
     }
     Enums: {
       app_role:

@@ -85,6 +85,13 @@
       "when": 1796110686701,
       "tag": "0011_create_ai_knowledge_center",
       "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1796285061791,
+      "tag": "0012_expose_safe_knowledge_search",
+      "breakpoints": true
     }
   ]
 }
